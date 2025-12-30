@@ -1,2 +1,30 @@
-# customer360-green-wave
-Customer 360 - Customer Entity Resolution demo for CIS 731 class - utilizing databricks solution accelerator
+# Customer Entity Resolution (CER360) – Academic Project
+Customer 360 - Customer Entity Resolution demo for CIS 731 class
+
+This project demonstrates an end-to-end Customer Entity Resolution (CER) workflow,
+completed as part of graduate coursework in the Master of Data Analytics program at Kansas State University.
+
+## Problem Framing
+Organizations often maintain fragmented customer records across CRM, support,
+and marketing systems. This project explores both rule-based and machine learning
+approaches to identifying whether two records represent the same real-world entity.
+
+## Project Flow
+1. Synthetic data generation across multiple systems
+2. Candidate pair generation and blocking
+3. Feature engineering for identity resolution
+4. Baseline rule-based matching
+5. Machine learning model training and evaluation
+
+## Techniques Used
+- Synthetic data generation with controlled noise
+- Blocking strategies to reduce pair explosion
+- String similarity metrics (fuzzy matching)
+- Baseline rules vs supervised ML comparison
+- Model evaluation using ROC / PR metrics
+
+## Notes
+This repository reflects an academic submission and is intentionally left
+as-is to preserve coursework context.
+
+Focus is on problem framing, methodology, and evaluation rather than production hardening.
