@@ -6,6 +6,14 @@ completed as part of graduate coursework in the Master of Data Analytics program
 
 Status: Academic project – no further development planned.
 
+## Execution Environment
+
+These notebooks were developed and executed in Databricks (Spark) and rely on
+Databricks runtime features (e.g., Spark session, DBFS, and cluster libraries).
+
+They are shared here for transparency of approach and code structure.
+Running end-to-end requires a Databricks workspace (or equivalent Spark environment).
+
 ## Problem Framing
 Organizations often maintain fragmented customer records across CRM, support,
 and marketing systems. This project explores both rule-based and machine learning
@@ -31,6 +39,14 @@ syntax-level coding, troubleshooting, and iteration speed.
 
 All problem framing, workflow design, feature selection, modeling decisions,
 and evaluation criteria were defined by the author.
+
+## How to Run (Databricks)
+
+1. Import the notebooks into Databricks (Repos or Workspace import).
+2. Attach to a cluster (Databricks Runtime with Spark).
+3. Install required Python libraries.
+4. Execute notebooks in order:
+   01_generate_data → 02_build_pairs → 03_features → 04_baseline_rules → 05_train_eval
 
 ## Notes
 This repository reflects an academic submission and is intentionally left
