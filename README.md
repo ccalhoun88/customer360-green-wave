@@ -4,6 +4,7 @@ Customer 360 - Customer Entity Resolution demo for CIS 731 class
 This project demonstrates an end-to-end Customer Entity Resolution (CER) workflow,
 completed as part of graduate coursework in the Master of Data Analytics program at Kansas State University.
 
+Status: Academic project – no further development planned.
 
 ## Problem Framing
 Organizations often maintain fragmented customer records across CRM, support,
